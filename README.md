@@ -17,6 +17,12 @@ I’ve designed and implemented several projects involving microcontrollers (Atm
 ---
 
 ## ⚙️ Projects
+###🔹 Environment Monitoring System using ESP32
+
+Features: monitor and display environmental parameters such as temperature, humidity, and air quality in real time.
+Implemented using ESP32 with Wi-Fi connectivity and MQTT protocol for wireless data transmission and remote monitoring.
+Demonstrates embedded systems programming, sensor interfacing, IoT communication, and real-time data handling.
+- [Project Files & Demo]([https://drive.google.com/drive/folders/1DlNBTLyt2Fx4jx297MdYDVIdE2QGpxVw?usp=sharing](https://drive.google.com/drive/folders/1hCqHksJM2luSOF25z_g3YWtaqoe-pZyp?usp=sharing)).
 
 ### 🔹 Fire-Fighter Robot
 - Controlled via Bluetooth using HC-05 module.  
@@ -64,6 +70,9 @@ I’ve designed and implemented several projects involving microcontrollers (Atm
 -Implemented using structs and file handling for persistent storage.
 -Demonstrates structured C programming and practical CRUD operations.
 - [Project Files & Demo](https://drive.google.com/drive/folders/1DlNBTLyt2Fx4jx297MdYDVIdE2QGpxVw?usp=sharing).
+
+
+
 
 ---
 
